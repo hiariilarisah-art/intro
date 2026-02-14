@@ -1,0 +1,441 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/><!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Introduction à la géographie · évolution historique</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            background-color: #f4f7fb;
+            color: #1e2b3c;
+            line-height: 1.7;
+            padding: 2rem 1rem;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 24px;
+            box-shadow: 0 20px 40px -10px rgba(0,20,30,0.2);
+            overflow: hidden;
+        }
+
+        header {
+            background: linear-gradient(145deg, #0b3954, #0b4b6b);
+            color: white;
+            padding: 3rem 2.5rem;
+        }
+
+        header h1 {
+            font-size: 2.8rem;
+            font-weight: 300;
+            letter-spacing: -0.02em;
+            margin-bottom: 0.5rem;
+        }
+
+        header h1 strong {
+            font-weight: 600;
+            color: #ffd966;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            max-width: 800px;
+            font-style: italic;
+        }
+
+        .toc {
+            background: #e9f0f5;
+            padding: 1.8rem 2.5rem;
+            border-bottom: 1px solid #cbd5e1;
+        }
+
+        .toc h2 {
+            font-weight: 500;
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: #0b3954;
+        }
+
+        .toc ul {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.8rem 1.8rem;
+            list-style: none;
+        }
+
+        .toc li a {
+            text-decoration: none;
+            background: white;
+            padding: 0.4rem 1.2rem;
+            border-radius: 40px;
+            color: #0b3954;
+            font-weight: 500;
+            font-size: 0.95rem;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.03);
+            transition: 0.2s;
+            border: 1px solid transparent;
+        }
+
+        .toc li a:hover {
+            background: #0b3954;
+            color: white;
+            border-color: #0b3954;
+        }
+
+        main {
+            padding: 2.5rem;
+        }
+
+        section {
+            margin-bottom: 3.5rem;
+            scroll-margin-top: 1rem;
+        }
+
+        h2 {
+            font-size: 2rem;
+            font-weight: 500;
+            border-left: 8px solid #0b6e8f;
+            padding-left: 1.2rem;
+            margin-bottom: 2rem;
+            color: #0a2e40;
+        }
+
+        h3 {
+            font-size: 1.4rem;
+            font-weight: 500;
+            margin: 1.8rem 0 0.8rem;
+            color: #145a78;
+        }
+
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.8rem;
+            margin: 2rem 0;
+        }
+
+        .card {
+            background: #f9fcff;
+            border-radius: 24px;
+            padding: 1.8rem;
+            border: 1px solid #dde7f0;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.02);
+        }
+
+        .card h4 {
+            font-size: 1.3rem;
+            color: #0b4b6b;
+            margin-bottom: 1rem;
+            border-bottom: 2px dotted #b3c9da;
+            padding-bottom: 0.4rem;
+        }
+
+        .badge {
+            display: inline-block;
+            background: #0b6e8f;
+            color: white;
+            font-size: 0.75rem;
+            font-weight: 600;
+            padding: 0.2rem 0.8rem;
+            border-radius: 30px;
+            letter-spacing: 0.5px;
+            margin-right: 0.6rem;
+        }
+
+        .timeline {
+            margin: 2rem 0;
+        }
+
+        .timeline-item {
+            display: flex;
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+            border-bottom: 1px solid #d3e2ed;
+            padding-bottom: 1.8rem;
+        }
+
+        .timeline-item:last-child {
+            border-bottom: none;
+        }
+
+        .timeline-date {
+            font-weight: 700;
+            font-size: 1.4rem;
+            color: #0b3954;
+            min-width: 140px;
+            background: #e3eef8;
+            padding: 0.3rem 1rem;
+            border-radius: 40px;
+            height: fit-content;
+            text-align: center;
+        }
+
+        .timeline-content {
+            flex: 1;
+        }
+
+        .timeline-content h3 {
+            margin-top: 0;
+            color: #1c4e6e;
+        }
+
+        figure {
+            background: white;
+            border-radius: 20px;
+            padding: 1.2rem;
+            border: 1px solid #cdddee;
+            margin: 1.5rem 0;
+            font-style: italic;
+            color: #2d4b63;
+        }
+
+        figcaption {
+            font-size: 0.9rem;
+            color: #607d8b;
+            margin-top: 0.5rem;
+        }
+
+        ul, ol {
+            margin-left: 1.5rem;
+            margin-top: 0.8rem;
+            margin-bottom: 1rem;
+        }
+
+        li {
+            margin-bottom: 0.4rem;
+        }
+
+        .quote {
+            background: #ebf3f9;
+            padding: 1.5rem 2rem;
+            border-radius: 30px;
+            font-size: 1.2rem;
+            font-weight: 400;
+            color: #10384b;
+            border-left: 6px solid #0b6e8f;
+            margin: 2rem 0;
+        }
+
+        footer {
+            background: #10384b;
+            color: #bcd7e6;
+            padding: 2rem 2.5rem;
+            text-align: center;
+            font-size: 0.95rem;
+        }
+
+        footer a {
+            color: #ffd966;
+            text-decoration: none;
+        }
+
+        @media (max-width: 700px) {
+            header h1 { font-size: 2rem; }
+            .toc ul { flex-direction: column; gap: 0.5rem; }
+            .timeline-item { flex-direction: column; gap: 0.5rem; }
+            .timeline-date { align-self: flex-start; }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <header>
+        <h1>Introduction à la <strong>géographie</strong></h1>
+        <p>Une science en mouvement : définitions, objets et parcours historique de l’Antiquité à nos jours</p>
+    </header>
+
+    <div class="toc">
+        <h2>🔍 exploration rapide</h2>
+        <ul>
+            <li><a href="#definitions">Définitions</a></li>
+            <li><a href="#espace">L’espace géographique</a></li>
+            <li><a href="#rapport">Homme & milieu</a></li>
+            <li><a href="#antiquite">Antiquité</a></li>
+            <li><a href="#moyenage">Moyen Âge</a></li>
+            <li><a href="#tempsmodernes">Temps modernes</a></li>
+            <li><a href="#contemporain">Époque contemporaine</a></li>
+            <li><a href="#actuel">Géographie actuelle</a></li>
+        </ul>
+    </div>
+
+    <main>
+        <!-- 1. Définitions probables -->
+        <section id="definitions">
+            <h2>📘 Qu’est‑ce que la géographie ?</h2>
+            <p>Science évolutive, la géographie ne se laisse enfermer dans aucune définition figée. Pourtant, trois conceptions majeures font consensus aujourd’hui :</p>
+            <div class="card-grid">
+                <div class="card">
+                    <h4>🌍 Science de l’espace</h4>
+                    <p>Elle étudie l’espace terrestre – de la haute atmosphère aux profondeurs océaniques – en tant que cadre et produit des sociétés. L’espace n’est ni abstrait ni cosmique : c’est l’épiderme de la Terre (J. Tricart).</p>
+                </div>
+                <div class="card">
+                    <h4>🤝 Rapport homme‑milieu</h4>
+                    <p>La géographie analyse les interactions entre les sociétés humaines et leur environnement naturel : influences, adaptations, transformations. Ni déterminisme absolu, ni indépendance totale.</p>
+                </div>
+                <div class="card">
+                    <h4>⚙️ Organisation & fonctionnement</h4>
+                    <p>Héritée de la « nouvelle géographie », cette approche met l’accent sur les structures spatiales, les réseaux, les flux et les polarisations qui donnent sa cohérence à l’espace.</p>
+                </div>
+            </div>
+            <figure>
+                📌 « Savoir vraiment, c’est savoir par les causes » — le géographe ne décrit pas seulement, il explique (pourquoi ce relief ? pourquoi cette répartition des maladies ?).
+            </figure>
+        </section>
+
+        <!-- 2. L’espace géographique : naturel et aménagé -->
+        <section id="espace">
+            <h2>🌐 L’espace géographique</h2>
+            <p>L’espace étudié par les géographes se déploie sur deux registres inséparables.</p>
+            <div style="display: flex; flex-wrap: wrap; gap: 1.5rem;">
+                <div style="flex: 1; min-width: 250px;">
+                    <h3>🏞️ Milieu naturel</h3>
+                    <ul>
+                        <li><span class="badge">Climatologie</span> Atmosphère (troposphère, stratosphère)</li>
+                        <li><span class="badge">Géomorphologie</span> Lithosphère, relief, tectonique, érosion</li>
+                        <li><span class="badge">Hydrologie</span> Eaux continentales & océanographie</li>
+                        <li><span class="badge">Biogéographie</span> Végétation, sols, écosystèmes</li>
+                    </ul>
+                </div>
+                <div style="flex: 1; min-width: 250px;">
+                    <h3>🏙️ Milieu aménagé</h3>
+                    <ul>
+                        <li><span class="badge">Géographie rurale</span> Campagnes, parcellaires, systèmes agricoles</li>
+                        <li><span class="badge">Géographie urbaine</span> Villes, réseaux, morphologie, fonctions</li>
+                        <li><span class="badge">Autres</span> Espaces industriels, touristiques, protégés…</li>
+                    </ul>
+                </div>
+            </div>
+            <p style="margin-top: 1.5rem;">Le géographe articule toujours <strong>description et explication</strong> : il ne se contente pas de localiser, il cherche les causes (structurales, climatiques, anthropiques) des configurations spatiales.</p>
+        </section>
+
+        <!-- 3. Rapport homme‑milieu : influence, pas déterminisme -->
+        <section id="rapport">
+            <h2>⚖️ Homme et milieu : l’équilibre épistémologique</h2>
+            <div class="quote">
+                « La nature propose, l’homme dispose » — L. Febvre résumant Vidal de la Blache (possibilisme).
+            </div>
+            <p>Longtemps la géographie a oscillé entre déterminisme (Ratzel : le milieu commande) et possibilisme (Vidal : l’homme choisit). Aujourd’hui on admet que le milieu <strong>influence</strong> mais ne détermine pas : l’innovation technique, les représentations culturelles et les rapports sociaux permettent parfois de défier les contraintes naturelles (ex. villes en plein désert, stations scientifiques polaires).</p>
+        </section>
+
+        <!-- 4. Évolution historique : une fresque chronologique -->
+        <section id="evolution">
+            <h2>⏳ Évolution de la pensée géographique</h2>
+
+            <!-- Antiquité -->
+            <div class="timeline" id="antiquite">
+                <div class="timeline-item">
+                    <div class="timeline-date">Antiquité</div>
+                    <div class="timeline-content">
+                        <h3>Hérodote, Strabon, Ptolémée</h3>
+                        <p>La géographie naît du besoin de décrire et de mesurer le monde. Les grecs mêlent récits de voyage (<strong>Hérodote</strong>, « père de l’histoire »), descriptions encyclopédiques (<strong>Strabon</strong>) et mathématiques (<strong>Ptolémée</strong> : coordonnées, projections). C’est une géographie utilitaire au service des navigateurs, commerçants et stratèges.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Moyen Âge -->
+            <div class="timeline" id="moyenage">
+                <div class="timeline-item">
+                    <div class="timeline-date">Moyen Âge</div>
+                    <div class="timeline-content">
+                        <h3>L’âge d’or arabo‑musulman</h3>
+                        <p>Pendant que l’Europe chrétienne stagne, les géographes arabes innovent. <strong>Al‑Idrîsî</strong> (XIIe) dresse pour Roger II de Sicile une soixantaine de cartes. <strong>Ibn Khaldûn</strong> (XIVe) analyse dans sa <em>Muqaddima</em> l’influence du climat sur les sociétés, esquissant une proto‑écologie humaine. Les voyageurs arabes accumulent une masse de données sur l’Asie et l’Afrique.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Temps modernes -->
+            <div class="timeline" id="tempsmodernes">
+                <div class="timeline-item">
+                    <div class="timeline-date">Temps modernes<br><small>(XVIe‑XVIIIe)</small></div>
+                    <div class="timeline-content">
+                        <h3>Grandes découvertes & cartographie</h3>
+                        <p>La Renaissance et les voyages de circumnavigation (Magellan, Cook) élargissent l’horizon. Les progrès de la cartographie (Mercator, 1569) et la multiplication des récits de voyage jettent les bases d’une géographie plus précise. À la fin du XVIIIe, <strong>Humboldt</strong> et <strong>Ritter</strong> préparent le terrain pour une géographie scientifique.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contemporain (XIXe-1ère moitié XXe) -->
+            <div class="timeline" id="contemporain">
+                <div class="timeline-item">
+                    <div class="timeline-date">XIXe – milieu XXe</div>
+                    <div class="timeline-content">
+                        <h3>Naissance des écoles nationales</h3>
+                        <ul>
+                            <li><strong>Allemagne</strong> : Humboldt (géobotanique, physique du globe), Ritter (géographie comparée), puis <strong>Ratzel</strong> (déterminisme environnemental, <em>Anthropogéographie</em>, concept d’espace vital).</li>
+                            <li><strong>France</strong> : <strong>Vidal de la Blache</strong> fonde la géographie régionale et le possibilisme ; la monographie régionale devient le genre académique par excellence. Ses disciples (Brunhes, Demangeon, De Martonne) dominent jusqu’aux années 1950.</li>
+                            <li><strong>États‑Unis</strong> : école de Berkeley (Sauer, géographie culturelle) et école de Chicago (écologie urbaine).</li>
+                        </ul>
+                        <p>La géographie classique est <strong>idiographique</strong> : elle privilégie le particulier, le paysage, la synthèse régionale.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Actuel (2nde moitié XXe – XXIe) -->
+            <div class="timeline" id="actuel">
+                <div class="timeline-item">
+                    <div class="timeline-date">2nde moitié XXe – aujourd’hui</div>
+                    <div class="timeline-content">
+                        <h3>Révolutions & diversification</h3>
+                        <p><strong>Années 1950-1970 : la nouvelle géographie.</strong> Révolution quantitative, néo‑positivisme, recherche de lois (Christaller, Hägerstrand). La géographie devient nomothétique, utilise modèles et statistiques.</p>
+                        <p><strong>Années 1970-1990 : éclatement fécond.</strong> Apparition de courants critiques :</p>
+                        <ul>
+                            <li><span class="badge">behavioriste</span> perception, vécu, image mentale (Lynch, Bailly) ;</li>
+                            <li><span class="badge">radical</span> marxiste, inégalités socio‑spatiales (Harvey, Castells) ;</li>
+                            <li><span class="badge">humaniste</span> attachement aux lieux, subjectivité (Yi‑Fu Tuan, Relph) ;</li>
+                            <li><span class="badge">systémique</span> interactions complexes, environnement ;</li>
+                            <li><span class="badge">chorématique</span> modélisation graphique (Brunet).</li>
+                        </ul>
+                        <p><strong>XXIe siècle :</strong> essor de la géomatique, des SIG, de la télédétection. Retour du territoire, géographie du genre, études post‑coloniales. La géographie se veut résolument <strong>science sociale</strong> sans rompre avec les sciences de la nature.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Une science sociale à part entière -->
+        <section>
+            <h2>🧭 La géographie aujourd’hui : un regard spécifique</h2>
+            <p>Le géographe n’est ni un médecin, ni un économiste, ni un sociologue… mais il collabore avec eux. Sa contribution unique est la <strong>spatialisation des faits</strong> :</p>
+            <ul>
+                <li><strong>Géographie de la santé</strong> : pourquoi le paludisme sévit‑il surtout dans l’Est de Madagascar ? Analyse des conditions écologiques (humidité, température) et sociales (habitat, mobilité).</li>
+                <li><strong>Géographie économique</strong> : pourquoi l’agriculture se concentre‑t‑elle dans les plaines alluviales de l’Ouest malgache ? Rôle de la fertilité (baiboho), de l’eau, de l’histoire agraire.</li>
+                <li><strong>Géographie urbaine</strong> : comment une ville s’organise‑t‑elle ? Site, situation, réseaux, ségrégations, polarisations.</li>
+            </ul>
+            <p>Comme l’écrivait Borne, « la géographie a été une histoire naturelle, elle est devenue physique et humaine, elle tend à devenir une science sociale ». Cette évolution ne renie pas ses racines naturalistes ; elle les intègre dans une compréhension globale des sociétés et de leurs espaces.</p>
+        </section>
+
+        <section>
+            <h2>📌 En résumé</h2>
+            <div class="card-grid">
+                <div class="card">
+                    <h4>Objet</h4>
+                    <p>L’espace terrestre habité, organisé, perçu, transformé.</p>
+                </div>
+                <div class="card">
+                    <h4>Démarche</h4>
+                    <p>Description, explication (causes), comparaison, modélisation.</p>
+                </div>
+                <div class="card">
+                    <h4>Question fondamentale</h4>
+                    <p><strong>Où ? Pourquoi là ? Comment ça fonctionne ?</strong></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Sources : synthèse des documents « INTRODUCTION .pdf », « epigeo1_2.pdf » (A. Belhedi) et « LA GEOGRAPHIE.pdf ». Conçu pour une introduction académique à la géographie.</p>
+        <p>📅 2026 · librement inspiré des cours d’épistémologie de la géographie</p>
+    </footer>
+</div>
+</body>
+</html>
